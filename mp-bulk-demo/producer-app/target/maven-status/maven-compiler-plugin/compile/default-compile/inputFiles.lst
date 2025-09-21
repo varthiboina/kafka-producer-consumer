@@ -1,0 +1,7 @@
+/Users/vn59jjp/MP_Project_Demo/mp-bulk-demo/producer-app/src/main/java/com/example/producer/ProducerApplication.java
+/Users/vn59jjp/MP_Project_Demo/mp-bulk-demo/producer-app/src/main/java/com/example/producer/config/KafkaProducerConfig.java
+/Users/vn59jjp/MP_Project_Demo/mp-bulk-demo/producer-app/src/main/java/com/example/producer/controller/ProducerController.java
+/Users/vn59jjp/MP_Project_Demo/mp-bulk-demo/producer-app/src/main/java/com/example/producer/dto/BulkEnvelope.java
+/Users/vn59jjp/MP_Project_Demo/mp-bulk-demo/producer-app/src/main/java/com/example/producer/dto/MPDocumentRequestDto.java
+/Users/vn59jjp/MP_Project_Demo/mp-bulk-demo/producer-app/src/main/java/com/example/producer/dto/MPSubmitRequestDto.java
+/Users/vn59jjp/MP_Project_Demo/mp-bulk-demo/producer-app/src/main/java/com/example/producer/service/BulkSender.java

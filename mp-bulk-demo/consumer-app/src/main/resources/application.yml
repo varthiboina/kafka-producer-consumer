@@ -1,0 +1,17 @@
+server:
+  port: 8082
+
+app:
+  topic:
+    in: mp.bulk.in
+    out: mp.bulk.out
+
+spring:
+  application:
+    name: consumer-app
+  kafka:
+    bootstrap-servers: localhost:29092
+    consumer:
+      group-id: mp-bulk-demo-consumer-v2   # <-- bump group to avoid old bad offsets
+    listener:
+      ack-mode: record

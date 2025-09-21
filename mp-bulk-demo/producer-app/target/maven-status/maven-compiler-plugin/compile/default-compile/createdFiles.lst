@@ -1,0 +1,10 @@
+com/example/producer/config/KafkaProducerConfig.class
+com/example/producer/dto/MPDocumentRequestDto.class
+com/example/producer/controller/ProducerController.class
+com/example/producer/dto/BulkEnvelope.class
+com/example/producer/dto/MPSubmitRequestDto$MPSubmitRequestDtoBuilder.class
+com/example/producer/dto/MPSubmitRequestDto.class
+com/example/producer/dto/BulkEnvelope$BulkEnvelopeBuilder.class
+com/example/producer/ProducerApplication.class
+com/example/producer/dto/MPDocumentRequestDto$MPDocumentRequestDtoBuilder.class
+com/example/producer/service/BulkSender.class

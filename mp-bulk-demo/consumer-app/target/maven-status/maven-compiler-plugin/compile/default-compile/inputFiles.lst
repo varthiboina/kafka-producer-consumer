@@ -1,0 +1,10 @@
+/Users/vn59jjp/MP_Project_Demo/mp-bulk-demo/consumer-app/src/main/java/com/example/consumer/ConsumerApplication.java
+/Users/vn59jjp/MP_Project_Demo/mp-bulk-demo/consumer-app/src/main/java/com/example/consumer/config/KafkaConsumerConfig.java
+/Users/vn59jjp/MP_Project_Demo/mp-bulk-demo/consumer-app/src/main/java/com/example/consumer/config/KafkaProducerConfig.java
+/Users/vn59jjp/MP_Project_Demo/mp-bulk-demo/consumer-app/src/main/java/com/example/consumer/dto/BulkEnvelope.java
+/Users/vn59jjp/MP_Project_Demo/mp-bulk-demo/consumer-app/src/main/java/com/example/consumer/dto/MPDocumentRequestDto.java
+/Users/vn59jjp/MP_Project_Demo/mp-bulk-demo/consumer-app/src/main/java/com/example/consumer/dto/MPSubmitRequestDto.java
+/Users/vn59jjp/MP_Project_Demo/mp-bulk-demo/consumer-app/src/main/java/com/example/consumer/dto/ResultEvent.java
+/Users/vn59jjp/MP_Project_Demo/mp-bulk-demo/consumer-app/src/main/java/com/example/consumer/service/BulkConsumer.java
+/Users/vn59jjp/MP_Project_Demo/mp-bulk-demo/consumer-app/src/main/java/com/example/consumer/service/BulkEnvelopeConsumer.java
+/Users/vn59jjp/MP_Project_Demo/mp-bulk-demo/consumer-app/src/main/java/com/example/consumer/service/DocumentService.java

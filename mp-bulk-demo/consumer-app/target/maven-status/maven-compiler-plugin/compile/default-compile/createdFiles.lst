@@ -1,0 +1,14 @@
+com/example/consumer/service/BulkConsumer.class
+com/example/consumer/dto/MPSubmitRequestDto.class
+com/example/consumer/config/KafkaConsumerConfig.class
+com/example/consumer/dto/ResultEvent$ResultEventBuilder.class
+com/example/consumer/dto/MPDocumentRequestDto.class
+com/example/consumer/dto/ResultEvent.class
+com/example/consumer/ConsumerApplication.class
+com/example/consumer/dto/BulkEnvelope$BulkEnvelopeBuilder.class
+com/example/consumer/dto/MPDocumentRequestDto$MPDocumentRequestDtoBuilder.class
+com/example/consumer/service/BulkEnvelopeConsumer.class
+com/example/consumer/dto/BulkEnvelope.class
+com/example/consumer/service/DocumentService.class
+com/example/consumer/dto/MPSubmitRequestDto$MPSubmitRequestDtoBuilder.class
+com/example/consumer/config/KafkaProducerConfig.class
